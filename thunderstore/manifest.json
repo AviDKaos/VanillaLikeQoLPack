@@ -1,0 +1,13 @@
+{
+  "name": "VanillaLikeQoLPack",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/AviDKaos/VanillaLikeQoLPack",
+  "description": "All of AviDKaos' How to Fish mods in one install: skin checklist, skin names on the slot machine, hold-to-buy shop and hotbar reordering. Vanilla-like and client-side, works in any lobby.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "AviDKaos-BetterShop-1.0.0",
+    "AviDKaos-EasyHotbarOrganization-1.0.0",
+    "AviDKaos-SlotMachineSkinNames-1.0.0",
+    "AviDKaos-VanillaLikeSkinChecklist-1.1.1"
+  ]
+}
