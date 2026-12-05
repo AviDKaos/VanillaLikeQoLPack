@@ -6,7 +6,9 @@ keeps its working name, `AviDKaosModpack`.
 
 ## Goal (agreed with the user, 2026-11-04)
 
-One install with all of the user's mods on Thunderstore, and only those plus BepInExPack. No config files. Upload it
+One install with all of the user's quality-of-life mods on Thunderstore, and only those plus BepInExPack.
+`DevToolsUnlocked` stays out on purpose (a testing tool with cheats, user's decision 2026-12-05): it's in `EXCLUDED`
+in `tools/update_pack.py`, so the script doesn't add it back. No config files. Upload it
 with the categories **Modpacks** and **AI Generated**.
 
 ## Layout
@@ -39,7 +41,10 @@ Run tools with `..\FastBuy\.venv\Scripts\python.exe -I`, which has Pillow.
 
 ## Compatibility of the mods
 
-- GUIDs are all different. Harmony targets only overlap on `RebindActionUI.OnEnable`, a postfix in three of the mods.
+- GUIDs are all different. Harmony targets only overlap on `RebindActionUI.OnEnable`, a postfix in three of the mods,
+  and `SlotMachine.OnRollFinished`, a postfix in SlotMachineSkinNames and BetterSkinRolls.
+- BetterSkinRolls isn't purely client-side but still works in any lobby: with a modded host the whole lobby sees the
+  filtered wheel, with a vanilla host only the roller's side changes. It has no keys.
 - Keyboard: K and U (skin menu), Left Shift (x10 at a bait shop), Left Alt (hotbar).
 - Controller: BetterShop and EasyHotbarOrganization share D-pad Down. One reacts to the buy button, the other to slot
   input (see `..\EasyHotbarOrganization\CLAUDE.md`).
@@ -63,4 +68,5 @@ doesn't download dependencies. The real test is installing the published pack in
 
 ## Status
 
-- 1.0.0 (2026-11-04): built, not published. `EasyHotbarOrganization` still has to reach the community list first.
+- 1.0.0: published on Thunderstore, tag `v1.0.0` (2026-11-18).
+- 1.1.0 (2026-12-05): adds BetterSkinRolls 1.0.0. Zip built, waiting for the user's upload, then the tag.

@@ -4,7 +4,7 @@
   python -I tools/update_pack.py --apply    update manifest.json and CHANGELOG.md, then build
   python -I tools/update_pack.py --build    build dist/<name>-<version>.zip from the current files
 
-The pack holds every package of the team in this community. Thunderstore dependencies are exact versions, so a new
+The pack holds every package of the team in this community, except the ones in EXCLUDED. Thunderstore dependencies are exact versions, so a new
 mod version needs a new pack version: patch when versions change, minor when a mod joins or leaves. The version isn't
 bumped again while the current one is still unpublished. Publish the mod first: a dependency has to exist.
 """
@@ -21,6 +21,8 @@ TEAM = "AviDKaos"
 COMMUNITY = "how-to-fish"
 LOADER = ("BepInEx", "BepInExPack")
 API = "https://thunderstore.io"
+# Team packages that stay out of the pack on purpose: DevToolsUnlocked is a cheat/testing tool.
+EXCLUDED = {"DevToolsUnlocked"}
 
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "thunderstore" / "manifest.json"
@@ -69,7 +71,7 @@ def wanted_dependencies(manifest):
     """
     listed = {p["name"]: p for p in fetch(f"/c/{COMMUNITY}/api/v1/package/") if p["owner"] == TEAM}
     pinned = {name for team, name, _ in map(split_dependency, manifest["dependencies"]) if team == TEAM}
-    names = (pinned | set(listed)) - {manifest["name"]}
+    names = (pinned | set(listed)) - {manifest["name"]} - EXCLUDED
 
     wanted, unlisted = [], []
     for name in sorted(names):
