@@ -69,4 +69,4 @@ doesn't download dependencies. The real test is installing the published pack in
 ## Status
 
 - 1.0.0: published on Thunderstore, tag `v1.0.0` (2026-11-18).
-- 1.1.0 (2026-12-05): adds BetterSkinRolls 1.0.0. Zip built, waiting for the user's upload, then the tag.
+- 1.1.0: adds BetterSkinRolls 1.0.0. Published on Thunderstore, tag `v1.1.0` (2026-12-05).
