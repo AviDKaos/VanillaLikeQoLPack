@@ -1,14 +1,14 @@
 {
   "name": "VanillaLikeQoLPack",
-  "version_number": "1.1.0",
+  "version_number": "1.1.1",
   "website_url": "https://github.com/AviDKaos/VanillaLikeQoLPack",
   "description": "All of AviDKaos' How to Fish quality-of-life mods in one install: skin checklist, slot machine skin names and rolls that skip completed weapons, hold-to-buy shop and hotbar reordering. Vanilla-like, works in any lobby.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
-    "AviDKaos-BetterShop-1.0.0",
-    "AviDKaos-BetterSkinRolls-1.0.0",
-    "AviDKaos-EasyHotbarOrganization-1.0.0",
+    "AviDKaos-BetterShop-1.0.1",
+    "AviDKaos-BetterSkinRolls-1.0.1",
+    "AviDKaos-EasyHotbarOrganization-1.0.1",
     "AviDKaos-SlotMachineSkinNames-1.0.0",
-    "AviDKaos-VanillaLikeSkinChecklist-1.1.1"
+    "AviDKaos-VanillaLikeSkinChecklist-1.1.2"
   ]
 }

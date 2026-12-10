@@ -70,3 +70,4 @@ doesn't download dependencies. The real test is installing the published pack in
 
 - 1.0.0: published on Thunderstore, tag `v1.0.0` (2026-11-18).
 - 1.1.0: adds BetterSkinRolls 1.0.0. Published on Thunderstore, tag `v1.1.0` (2026-12-05).
+- 1.1.1: hotfix versions of BetterShop, BetterSkinRolls, EasyHotbarOrganization and VanillaLikeSkinChecklist. Zip built (2026-12-09), not uploaded yet.
